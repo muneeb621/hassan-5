@@ -1,0 +1,1 @@
+import{j as s,Y as t,h as o,a1 as p}from"./index-Bqog02aj.js";function l({tone:e,dot:a=!1,children:n,className:r}){return s.jsxs("span",{className:o("inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 py-0.5 text-[11px] font-medium",p(e),r),children:[a&&s.jsx("span",{className:"h-1.5 w-1.5 rounded-full bg-current"}),n||t(e)]})}export{l as B};
